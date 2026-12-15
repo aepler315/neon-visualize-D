@@ -1,0 +1,6 @@
+{
+  "name": "Stereophony Lab",
+  "description": "Open-ended audio-visual experimentation engine operating strictly on mixed stereo audio features, evaluating suite chemistry across 5 distinct mechanisms and executing mutated experiments with JSONL logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
